@@ -14,6 +14,22 @@ Think of skills as onboarding guides that help agents understand how you work.
 - **Each skill is a folder** containing a `SKILL.md` file with YAML frontmatter and markdown content
 - **Warp agents automatically discover** and load skills when relevant to your current task
 
+## Available Skills
+
+- **ci-fix** — Diagnose and fix GitHub Actions CI failures. Inspects workflow runs and logs, identifies root causes, implements minimal fixes, and pushes to a fix branch.
+- **create-pull-request** — Create a GitHub pull request following project conventions. Handles commit analysis, branch management, and PR creation using the `gh` CLI tool.
+- **docs-update** — Update user-facing documentation when code changes. Analyzes recent commits and generates documentation updates to keep docs in sync.
+- **github-bug-report-triage** — Triage GitHub bug reports for actionability. Evaluates whether a bug issue has sufficient detail and identifies missing information.
+- **github-issue-dedupe** — Detect duplicate GitHub issues using semantic search and keyword matching.
+- **mcp-builder** — Build high-quality MCP (Model Context Protocol) servers that let LLMs interact with external services through well-designed tools.
+- **scheduler** — Schedule on-device reminders and local actions. Set personal reminders or run lightweight local tasks at a specific time or interval.
+- **seo-aeo-audit** — Optimize for search engine visibility, ranking, and AI citations. Improve SEO, fix meta tags, add structured data, and improve AEO.
+- **slack-qa-investigate** — Investigate and answer repository questions in read-only mode. Provides research-backed answers from codebase and documentation.
+- **terraform-style-check** — Generate Terraform HCL code following HashiCorp's official style conventions and best practices.
+- **web-accessibility-audit** — Audit web applications for WCAG accessibility compliance. Identifies common violations and provides remediation guidance.
+- **web-performance-audit** — Audit web performance using Chrome DevTools MCP. Profile, debug, or optimize page load performance and Lighthouse scores.
+- **webapp-testing** — Test local web applications with Playwright. Verify frontend functionality, debug UI behavior, and capture browser screenshots.
+
 ## Using These Skills
 
 To use a skill from this repository:
